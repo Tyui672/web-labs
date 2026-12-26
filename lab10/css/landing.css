@@ -1,0 +1,97 @@
+/* Свои стили лендинга: только то, чего нет в Bootstrap. */
+.landing {
+    font-family: "Golos Text", Arial, sans-serif;
+    background-color: #fafafa;
+    color: #202020;
+}
+
+.landing-brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.brand-dot,
+.landing .nav-link.active,
+.landing .nav-link:hover {
+    color: tomato;
+}
+
+.hero {
+    background: linear-gradient(135deg, #fff3ee 0%, #fafafa 60%);
+}
+
+.hero-badge {
+    background-color: #ffe1d8;
+    color: #8a2b14;
+    font-weight: 600;
+}
+
+.hero-heading {
+    font-size: clamp(2rem, 6vw, 3.6rem);
+    line-height: 1.05;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.fact-value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: tomato;
+}
+
+.section-title {
+    font-weight: 800;
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
+}
+
+.benefit {
+    border: 1px solid #ececec;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.benefit:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.step-number {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: tomato;
+    color: white;
+    font-weight: 800;
+}
+
+.cta {
+    background-color: #1b1b1b;
+}
+
+.cta-text {
+    color: #d6d6d6;
+}
+
+.cta-button:hover {
+    background-color: tomato;
+    border-color: tomato;
+    color: white;
+}
+
+.contact-link {
+    color: #202020;
+    font-size: 1.15rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.contact-link:hover {
+    color: tomato;
+}

@@ -1,0 +1,69 @@
+@page {
+    margin: 16mm;
+}
+
+body {
+    display: block;
+    min-height: 0;
+    background: white;
+    color: black;
+    font-size: 10pt;
+}
+
+.container {
+    width: 100%;
+}
+
+.site-nav,
+.action,
+.menu-jump,
+.dish-add,
+.dish-filters,
+.order-form,
+.form-card {
+    display: none;
+}
+
+.site-header,
+.site-footer {
+    background: white;
+    color: black;
+}
+
+.hero {
+    display: block;
+    padding: 10mm 0 0;
+}
+
+.hero-photo {
+    width: 90mm;
+    height: 48mm;
+}
+
+.section {
+    padding: 5mm 0;
+}
+
+.dish-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3mm;
+}
+
+.dish-card {
+    padding: 3mm;
+    border: 1px solid #aaa;
+    border-radius: 0;
+    filter: none;
+    break-inside: avoid;
+}
+
+.dish-card img {
+    height: 24mm;
+    border-radius: 0;
+    object-fit: cover;
+}
+
+h1,
+h2 {
+    break-after: avoid;
+}

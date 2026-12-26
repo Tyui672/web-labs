@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+    <title>Напиток</title>
+    <path d="M42 26l4-18h10" fill="none" stroke="#a0522d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M24 26c0-8 7-12 16-12s16 4 16 12z" fill="#dfe3e8" stroke="#3b2a1e" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="20" y="26" width="40" height="6" rx="3" fill="#dfe3e8" stroke="#3b2a1e" stroke-width="2.5"/>
+    <path d="M24 32h32l-4 40H28z" fill="#f6c453" stroke="#3b2a1e" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="40" cy="48" r="8" fill="#fff3c4" stroke="#3b2a1e" stroke-width="2"/>
+    <path d="M26 56h28" stroke="#3b2a1e" stroke-width="2.5"/>
+</svg>

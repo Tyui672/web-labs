@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../assets/golos.css">
+    <title>Оформить заказ — Полдень</title>
+    <link rel="icon" href="images/icons/soup.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/print.css" media="print">
+    <script src="js/config.js" defer></script>
+    <script src="js/notification.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/combos.js" defer></script>
+    <script src="js/dishes.js" defer></script>
+    <script src="js/render-menu.js" defer></script>
+    <script src="js/delivery.js" defer></script>
+    <script src="js/checkout.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Полдень<span class="brand-mark">.</span></a>
+            <nav class="site-nav" aria-label="Основное меню">
+                <a href="index.html">Главная</a>
+                <a href="menu.html">Собрать ланч</a>
+                <a href="order.html" class="active" aria-current="page">Оформить заказ</a>
+                <a href="delivery.html">Доставка</a>
+                <a href="feedback.html">Обратная связь</a>
+                <a href="login.html">Войти</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container menu-main order-page">
+        <h1>Оформить заказ</h1>
+        <p class="menu-status" id="menu-status">Загружаем состав заказа…</p>
+        <section class="menu-section" aria-labelledby="composition-title">
+            <h2 id="composition-title">Состав заказа</h2>
+            <p class="composition-empty" id="composition-empty" hidden>Ничего не выбрано. Чтобы добавить блюда в заказ, перейдите на страницу <a href="menu.html">Собрать ланч</a>.</p>
+            <div class="dish-grid" id="composition-grid"></div>
+        </section>
+        <section class="order-section" id="order" aria-labelledby="order-title">
+            <h2 id="order-title">Оформление заказа</h2>
+            <form class="order-form" id="order-form" novalidate>
+                <div class="order-columns">
+                    <div class="order-pane">
+                        <h3>Ваш заказ</h3>
+                        <div class="order-category" data-order-category="soup">
+                            <strong>Суп</strong>
+                            <p class="order-item-text">Не выбран</p>
+                        </div>
+                        <div class="order-category" data-order-category="main-course">
+                            <strong>Главное блюдо</strong>
+                            <p class="order-item-text">Не выбрано</p>
+                        </div>
+                        <div class="order-category" data-order-category="salad">
+                            <strong>Салат или стартер</strong>
+                            <p class="order-item-text">Не выбран</p>
+                        </div>
+                        <div class="order-category" data-order-category="drink">
+                            <strong>Напиток</strong>
+                            <p class="order-item-text">Не выбран</p>
+                        </div>
+                        <div class="order-category" data-order-category="dessert">
+                            <strong>Десерт</strong>
+                            <p class="order-item-text">Не выбран</p>
+                        </div>
+                        <p class="order-total">
+                            Стоимость заказа
+                            <span class="order-amount" id="order-amount">0 ₽</span>
+                        </p>
+                        <div class="field">
+                            <label for="comment">Комментарий к заказу</label>
+                            <textarea id="comment" name="comment" rows="4"></textarea>
+                        </div>
+                    </div>
+                    <div class="order-pane">
+                        <h3>Ваши данные</h3>
+                        <div class="field">
+                            <label for="full-name">Имя</label>
+                            <input id="full-name" name="full_name" type="text" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="order-email">Email</label>
+                            <input id="order-email" name="email" type="email" autocomplete="email" required>
+                        </div>
+                        <label class="option"><input type="checkbox" name="subscribe" value="1" checked> Получать информацию о скидках и акциях</label>
+                        <div class="field">
+                            <label for="phone">Номер телефона</label>
+                            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+                        </div>
+                        <div class="field">
+                            <label for="address">Адрес доставки</label>
+                            <input id="address" name="delivery_address" type="text" autocomplete="street-address" required>
+                            <span class="field-hint">Доставка осуществляется только по Москве</span>
+                        </div>
+                        <fieldset class="options">
+                            <legend>Время доставки</legend>
+                            <label class="option"><input id="asap" type="radio" name="delivery_type" value="now" checked> Как можно скорее</label>
+                            <label class="option"><input id="scheduled" type="radio" name="delivery_type" value="by_time"> К указанному времени</label>
+                        </fieldset>
+                        <div class="field">
+                            <label for="delivery-time">Укажите время доставки</label>
+                            <input id="delivery-time" name="delivery_time" type="time" min="07:00" max="23:00" step="300" disabled>
+                            <span class="field-hint">Доступное время доставки с 7:00 до 23:00, шаг 5 минут</span>
+                        </div>
+                        <div class="form-actions">
+                            <button type="reset" class="secondary">Сбросить</button>
+                            <button type="submit">Отправить</button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer" id="contacts">
+        <div class="container">
+            <p><strong>Контакты</strong></p>
+            <p>Телефон: <a href="tel:+70000000000">+7 (000) 000-00-00</a> · ежедневно с 07:00 до 23:00</p>
+            <p>Почта: <a href="mailto:lunch@example.com">lunch@example.com</a></p>
+        </div>
+    </footer>
+</body>
+</html>

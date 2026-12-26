@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../assets/golos.css">
+    <title>Заказы — Полдень</title>
+    <link rel="icon" href="images/icons/soup.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/print.css" media="print">
+    <script src="js/config.js" defer></script>
+    <script src="js/notification.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/dishes.js" defer></script>
+    <script src="js/orders.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Полдень<span class="brand-mark">.</span></a>
+            <nav class="site-nav" aria-label="Основное меню">
+                <a href="index.html">Главная</a>
+                <a href="menu.html">Собрать ланч</a>
+                <a href="order.html">Оформить заказ</a>
+                <a href="orders.html" class="active" aria-current="page">Заказы</a>
+                <a href="delivery.html">Доставка</a>
+                <a href="feedback.html">Обратная связь</a>
+                <a href="login.html">Войти</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container menu-main orders-page">
+        <h1>Заказы</h1>
+        <section class="menu-section" aria-labelledby="history-title">
+            <h2 id="history-title">История заказов</h2>
+            <p class="menu-status" id="orders-status">Загружаем заказы…</p>
+            <div class="table-wrap">
+                <table class="orders-table" id="orders-table" hidden>
+                    <thead>
+                        <tr>
+                            <th scope="col">№</th>
+                            <th scope="col">Дата оформления</th>
+                            <th scope="col">Состав заказа</th>
+                            <th scope="col">Стоимость</th>
+                            <th scope="col">Время доставки</th>
+                            <th scope="col">Действия</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orders-body"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer" id="contacts">
+        <div class="container">
+            <p><strong>Контакты</strong></p>
+            <p>Телефон: <a href="tel:+70000000000">+7 (000) 000-00-00</a> · ежедневно с 07:00 до 23:00</p>
+            <p>Почта: <a href="mailto:lunch@example.com">lunch@example.com</a></p>
+        </div>
+    </footer>
+    <dialog class="modal" id="view-modal" aria-labelledby="view-title">
+        <div class="modal-header">
+            <h2 id="view-title">Просмотр заказа</h2>
+            <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+        </div>
+        <div class="modal-body" id="view-body"></div>
+        <div class="modal-footer">
+            <button type="button" data-close>Ок</button>
+        </div>
+    </dialog>
+    <dialog class="modal" id="edit-modal" aria-labelledby="edit-title">
+        <form id="edit-form" novalidate>
+            <div class="modal-header">
+                <h2 id="edit-title">Редактирование заказа</h2>
+                <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-row">
+                    <span class="modal-label">Дата оформления</span>
+                    <span id="edit-date"></span>
+                </div>
+                <h3>Доставка</h3>
+                <div class="modal-row">
+                    <label class="modal-label" for="edit-name">Имя получателя</label>
+                    <input id="edit-name" name="full_name" type="text" autocomplete="name" required>
+                </div>
+                <div class="modal-row">
+                    <label class="modal-label" for="edit-address">Адрес доставки</label>
+                    <input id="edit-address" name="delivery_address" type="text" autocomplete="street-address" required>
+                </div>
+                <fieldset class="modal-row">
+                    <legend class="modal-label">Тип доставки</legend>
+                    <span class="modal-options">
+                        <label class="option"><input id="edit-asap" type="radio" name="delivery_type" value="now"> Как можно скорее</label>
+                        <label class="option"><input id="edit-scheduled" type="radio" name="delivery_type" value="by_time"> Ко времени</label>
+                    </span>
+                </fieldset>
+                <div class="modal-row">
+                    <label class="modal-label" for="edit-time">Время доставки</label>
+                    <input id="edit-time" name="delivery_time" type="time" min="07:00" max="23:00" step="300">
+                </div>
+                <div class="modal-row">
+                    <label class="modal-label" for="edit-phone">Телефон</label>
+                    <input id="edit-phone" name="phone" type="tel" autocomplete="tel" required>
+                </div>
+                <div class="modal-row">
+                    <label class="modal-label" for="edit-email">Email</label>
+                    <input id="edit-email" name="email" type="email" autocomplete="email" required>
+                </div>
+                <h3><label for="edit-comment">Комментарий</label></h3>
+                <textarea id="edit-comment" name="comment" rows="3"></textarea>
+                <h3>Состав заказа</h3>
+                <div id="edit-composition"></div>
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" type="button" data-close>Отмена</button>
+                <button class="button-save" type="submit">Сохранить</button>
+            </div>
+        </form>
+    </dialog>
+    <dialog class="modal" id="delete-modal" aria-labelledby="delete-title">
+        <div class="modal-header">
+            <h2 id="delete-title">Удаление заказа</h2>
+            <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+        </div>
+        <div class="modal-body">
+            <p>Вы уверены, что хотите удалить заказ?</p>
+        </div>
+        <div class="modal-footer">
+            <button class="secondary" type="button" data-close>Отмена</button>
+            <button class="button-danger" type="button" id="delete-confirm">Да</button>
+        </div>
+    </dialog>
+</body>
+</html>

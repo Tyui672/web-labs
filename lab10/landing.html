@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../assets/golos.css">
+    <title>О нас — Полдень, доставка бизнес-ланчей</title>
+    <link rel="icon" href="images/icons/soup.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/landing.css">
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+</head>
+<body class="landing">
+    <header class="sticky-top bg-white border-bottom">
+        <nav class="navbar navbar-expand-lg" aria-label="Основное меню">
+            <div class="container">
+                <a class="navbar-brand landing-brand" href="index.html">Полдень<span class="brand-dot">.</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#landing-nav" aria-controls="landing-nav" aria-expanded="false" aria-label="Открыть меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="landing-nav">
+                    <ul class="navbar-nav ms-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link" href="menu.html">Собрать ланч</a></li>
+                        <li class="nav-item"><a class="nav-link" href="order.html">Оформить заказ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="orders.html">Заказы</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="landing.html" aria-current="page">О нас</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero py-5" aria-labelledby="hero-title">
+            <div class="container py-lg-4">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-12 col-lg-6">
+                        <p class="hero-badge d-inline-block rounded-pill px-3 py-1 mb-3">Доставка по Москве с 7:00 до 23:00</p>
+                        <h1 class="hero-heading fw-bold mb-3" id="hero-title">Бизнес-ланчи, которые вы собираете сами</h1>
+                        <p class="lead mb-4">«Полдень» привозит горячие обеды в офис и домой. Выберите суп, главное блюдо, салат, напиток и десерт, а мы доставим их как можно скорее или к нужному времени.</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a class="btn btn-dark btn-lg px-4" href="menu.html">Собрать ланч</a>
+                            <a class="btn btn-outline-dark btn-lg px-4" href="#how">Как это работает</a>
+                        </div>
+                        <div class="row row-cols-3 g-2 mt-4 text-center hero-facts">
+                            <div class="col">
+                                <p class="fact-value mb-0">5</p>
+                                <p class="small mb-0">вариантов комбо</p>
+                            </div>
+                            <div class="col">
+                                <p class="fact-value mb-0">16</p>
+                                <p class="small mb-0">часов в день</p>
+                            </div>
+                            <div class="col">
+                                <p class="fact-value mb-0">5</p>
+                                <p class="small mb-0">категорий блюд</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <img class="img-fluid rounded-4 shadow hero-image" src="images/lunch.jpg" alt="Готовые обеды, салаты и напитки в упаковке для доставки" width="1200" height="800">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5" aria-labelledby="benefits-title">
+            <div class="container">
+                <h2 class="section-title text-center mb-2" id="benefits-title">Почему выбирают «Полдень»</h2>
+                <p class="text-center text-secondary mb-4">Четыре причины заказывать обед у нас</p>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                    <div class="col">
+                        <div class="benefit h-100 p-4 rounded-4 bg-white">
+                            <img src="images/icons/main.svg" alt="" width="56" height="56">
+                            <h3 class="h5 mt-3">Свой состав</h3>
+                            <p class="mb-0 text-secondary">Собираете ланч из пяти категорий и сразу видите итоговую стоимость.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="benefit h-100 p-4 rounded-4 bg-white">
+                            <img src="images/icons/soup.svg" alt="" width="56" height="56">
+                            <h3 class="h5 mt-3">Горячее остаётся горячим</h3>
+                            <p class="mb-0 text-secondary">Упаковываем горячие и холодные блюда отдельно, чтобы они доехали как надо.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="benefit h-100 p-4 rounded-4 bg-white">
+                            <img src="images/icons/drink.svg" alt="" width="56" height="56">
+                            <h3 class="h5 mt-3">Точно ко времени</h3>
+                            <p class="mb-0 text-secondary">Привезём как можно скорее или к выбранному времени с шагом 5 минут.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="benefit h-100 p-4 rounded-4 bg-white">
+                            <img src="images/icons/salad.svg" alt="" width="56" height="56">
+                            <h3 class="h5 mt-3">Меню на любой вкус</h3>
+                            <p class="mb-0 text-secondary">Мясные, рыбные и вегетарианские блюда, удобные фильтры по каждой категории.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5 bg-white border-top border-bottom" id="how" aria-labelledby="how-title">
+            <div class="container">
+                <h2 class="section-title text-center mb-4" id="how-title">Как сделать заказ</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-4">
+                        <div class="step d-flex gap-3">
+                            <span class="step-number">1</span>
+                            <div>
+                                <h3 class="h5">Выберите блюда</h3>
+                                <p class="mb-0 text-secondary">На странице «Собрать ланч» отметьте блюда, подходящие под одно из комбо.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="step d-flex gap-3">
+                            <span class="step-number">2</span>
+                            <div>
+                                <h3 class="h5">Укажите адрес</h3>
+                                <p class="mb-0 text-secondary">Заполните контакты, адрес и удобное время доставки.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="step d-flex gap-3">
+                            <span class="step-number">3</span>
+                            <div>
+                                <h3 class="h5">Получите обед</h3>
+                                <p class="mb-0 text-secondary">Курьер привезёт заказ, а изменить или отменить его можно на странице «Заказы».</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta rounded-4 p-4 p-md-5">
+                    <div class="row align-items-center g-4">
+                        <div class="col-12 col-lg-8">
+                            <h2 class="section-title text-white mb-2" id="cta-title">Проголодались? Соберите ланч за пару минут</h2>
+                            <p class="mb-0 cta-text">Выберите блюда, а мы посчитаем стоимость и проверим, что получилось полноценное комбо.</p>
+                        </div>
+                        <div class="col-12 col-lg-4 text-lg-end">
+                            <a class="btn btn-light btn-lg px-4 cta-button" href="menu.html">Перейти к «Собрать ланч»</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5" id="feedback" aria-labelledby="feedback-title">
+            <div class="container">
+                <div class="row g-4 g-lg-5">
+                    <div class="col-12 col-lg-7">
+                        <h2 class="section-title mb-3" id="feedback-title">Обратная связь</h2>
+                        <form class="p-4 rounded-4 bg-white border" action="https://httpbin.org/post" method="post">
+                            <div class="row g-3">
+                                <div class="col-12 col-md-6">
+                                    <label class="form-label" for="landing-name">Имя</label>
+                                    <input class="form-control" id="landing-name" name="name" type="text" autocomplete="name" required>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label class="form-label" for="landing-email">Email</label>
+                                    <input class="form-control" id="landing-email" name="email" type="email" autocomplete="email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="landing-topic">Тема обращения</label>
+                                    <select class="form-select" id="landing-topic" name="topic" required>
+                                        <option value="">Выберите тему</option>
+                                        <option value="question">Вопрос</option>
+                                        <option value="suggestion">Предложение</option>
+                                        <option value="complaint">Жалоба</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="landing-message">Сообщение</label>
+                                    <textarea class="form-control" id="landing-message" name="message" rows="4" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" id="landing-consent" name="consent" type="checkbox" value="yes" required>
+                                        <label class="form-check-label" for="landing-consent">Даю согласие на обработку персональных данных</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-dark px-4" type="submit">Отправить</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-12 col-lg-5">
+                        <h2 class="section-title mb-3">Контакты</h2>
+                        <ul class="list-unstyled contact-list">
+                            <li class="p-3 mb-3 rounded-4 bg-white border">
+                                <p class="small text-secondary mb-1">Телефон</p>
+                                <a class="contact-link" href="tel:+70000000000">+7 (000) 000-00-00</a>
+                            </li>
+                            <li class="p-3 mb-3 rounded-4 bg-white border">
+                                <p class="small text-secondary mb-1">Почта</p>
+                                <a class="contact-link" href="mailto:lunch@example.com">lunch@example.com</a>
+                            </li>
+                            <li class="p-3 mb-3 rounded-4 bg-white border">
+                                <p class="small text-secondary mb-1">Часы работы</p>
+                                <p class="mb-0">Ежедневно с 07:00 до 23:00</p>
+                            </li>
+                            <li class="p-3 rounded-4 bg-white border">
+                                <p class="small text-secondary mb-1">Зона доставки</p>
+                                <p class="mb-0">Доставка осуществляется только по Москве</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-black text-white py-4" id="contacts">
+        <div class="container">
+            <div class="row g-3 align-items-center">
+                <div class="col-12 col-md-6">
+                    <p class="mb-0"><strong>Полдень.</strong> Доставка бизнес-ланчей по Москве</p>
+                </div>
+                <div class="col-12 col-md-6 text-md-end">
+                    <p class="mb-0">Телефон: <a class="text-white" href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

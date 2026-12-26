@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Собрать ланч — Полдень</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script src="js/static-menu.js" defer></script>
+  <script src="js/delivery.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Полдень<span class="brand-mark">.</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="menu.html" class="active" aria-current="page">Собрать ланч</a>
+        <a href="delivery.html">Доставка</a>
+        <a href="feedback.html">Обратная связь</a>
+        <a href="login.html">Войти</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container menu-main">
+    <h1>Собрать ланч</h1>
+    <p class="menu-lead">Выбери по одному блюду из нужных категорий.</p>
+    <a class="action menu-jump" href="#order">Перейти к заказу</a>
+    <section class="menu-section" aria-labelledby="title-soup">
+      <h2 id="title-soup">Выберите суп</h2>
+      <div class="dish-grid" id="dishes-soup">
+        <div class="dish-card">
+          <img src="images/gazpacho.jpg" alt="Гаспачо" width="247" height="247" loading="lazy">
+          <p class="dish-price">195 ₽</p>
+          <p class="dish-name">Гаспачо</p>
+          <p class="dish-count">350 г</p>
+          <button class="dish-add" type="button" data-category="soup" data-keyword="gazpacho" aria-label="Добавить: Гаспачо">Добавить</button>
+        </div>
+        <div class="dish-card">
+          <img src="images/mushroom-soup.jpg" alt="Грибной суп-пюре" width="247" height="247" loading="lazy">
+          <p class="dish-price">185 ₽</p>
+          <p class="dish-name">Грибной суп-пюре</p>
+          <p class="dish-count">330 г</p>
+          <button class="dish-add" type="button" data-category="soup" data-keyword="mushroom-soup" aria-label="Добавить: Грибной суп-пюре">Добавить</button>
+        </div>
+        <div class="dish-card">
+          <img src="images/norwegian-soup.jpg" alt="Норвежский суп" width="247" height="247" loading="lazy">
+          <p class="dish-price">270 ₽</p>
+          <p class="dish-name">Норвежский суп</p>
+          <p class="dish-count">330 г</p>
+          <button class="dish-add" type="button" data-category="soup" data-keyword="norwegian-soup" aria-label="Добавить: Норвежский суп">Добавить</button>
+        </div>
+      </div>
+    </section>
+    <section class="menu-section" aria-labelledby="title-main">
+      <h2 id="title-main">Выберите главное блюдо</h2>
+      <div class="dish-grid" id="dishes-main">
+        <div class="dish-card">
+          <img src="images/potatoes.jpg" alt="Жареная картошка с грибами" width="247" height="247" loading="lazy">
+          <p class="dish-price">150 ₽</p>
+          <p class="dish-name">Жареная картошка с грибами</p>
+          <p class="dish-count">250 г</p>
+          <button class="dish-add" type="button" data-category="main" data-keyword="potatoes" aria-label="Добавить: Жареная картошка с грибами">Добавить</button>
+        </div>
+        <div class="dish-card">
+          <img src="images/lasagna.jpg" alt="Лазанья" width="247" height="247" loading="lazy">
+          <p class="dish-price">385 ₽</p>
+          <p class="dish-name">Лазанья</p>
+          <p class="dish-count">310 г</p>
+          <button class="dish-add" type="button" data-category="main" data-keyword="lasagna" aria-label="Добавить: Лазанья">Добавить</button>
+        </div>
+        <div class="dish-card">
+          <img src="images/chicken-cutlets.jpg" alt="Куриные котлеты с картофельным пюре" width="247" height="247" loading="lazy">
+          <p class="dish-price">225 ₽</p>
+          <p class="dish-name">Куриные котлеты с картофельным пюре</p>
+          <p class="dish-count">280 г</p>
+          <button class="dish-add" type="button" data-category="main" data-keyword="chicken-cutlets" aria-label="Добавить: Куриные котлеты с картофельным пюре">Добавить</button>
+        </div>
+      </div>
+    </section>
+    <section class="menu-section" aria-labelledby="title-drink">
+      <h2 id="title-drink">Выберите напиток</h2>
+      <div class="dish-grid" id="dishes-drink">
+        <div class="dish-card">
+          <img src="images/orange-juice.jpg" alt="Апельсиновый сок" width="247" height="247" loading="lazy">
+          <p class="dish-price">120 ₽</p>
+          <p class="dish-name">Апельсиновый сок</p>
+          <p class="dish-count">300 мл</p>
+          <button class="dish-add" type="button" data-category="drink" data-keyword="orange-juice" aria-label="Добавить: Апельсиновый сок">Добавить</button>
+        </div>
+        <div class="dish-card">
+          <img src="images/apple-juice.jpg" alt="Яблочный сок" width="247" height="247" loading="lazy">
+          <p class="dish-price">90 ₽</p>
+          <p class="dish-name">Яблочный сок</p>
+          <p class="dish-count">300 мл</p>
+          <button class="dish-add" type="button" data-category="drink" data-keyword="apple-juice" aria-label="Добавить: Яблочный сок">Добавить</button>
+        </div>
+        <div class="dish-card">
+          <img src="images/green-tea.jpg" alt="Зелёный чай" width="247" height="247" loading="lazy">
+          <p class="dish-price">100 ₽</p>
+          <p class="dish-name">Зелёный чай</p>
+          <p class="dish-count">300 мл</p>
+          <button class="dish-add" type="button" data-category="drink" data-keyword="green-tea" aria-label="Добавить: Зелёный чай">Добавить</button>
+        </div>
+      </div>
+    </section>
+    <section class="order-section" id="order" aria-labelledby="order-title">
+      <h2 id="order-title">Сделать заказ</h2>
+      <form class="order-form" id="order-form" action="https://httpbin.org/post" method="post">
+        <p class="field-hint">Учебная отправка. Для проверки используй вымышленные контактные данные.</p>
+        <div class="order-columns">
+          <div class="order-pane">
+            <h3>Ваш заказ</h3>
+            <div class="field">
+              <label for="static-soup">Суп</label>
+              <select id="static-soup" name="soup">
+                <option value="">Не выбрано</option>
+                <option value="gazpacho">Гаспачо — 195 ₽</option>
+                <option value="mushroom-soup">Грибной суп-пюре — 185 ₽</option>
+                <option value="norwegian-soup">Норвежский суп — 270 ₽</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="static-main">Главное блюдо</label>
+              <select id="static-main" name="main">
+                <option value="">Не выбрано</option>
+                <option value="potatoes">Жареная картошка с грибами — 150 ₽</option>
+                <option value="lasagna">Лазанья — 385 ₽</option>
+                <option value="chicken-cutlets">Куриные котлеты с картофельным пюре — 225 ₽</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="static-drink">Напиток</label>
+              <select id="static-drink" name="drink">
+                <option value="">Не выбрано</option>
+                <option value="orange-juice">Апельсиновый сок — 120 ₽</option>
+                <option value="apple-juice">Яблочный сок — 90 ₽</option>
+                <option value="green-tea">Зелёный чай — 100 ₽</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="comment">Комментарий к заказу</label>
+              <textarea id="comment" name="comment" rows="4"></textarea>
+            </div>
+          </div>
+          <div class="order-pane">
+            <h3>Ваши данные</h3>
+            <div class="field">
+              <label for="customer-name">Имя</label>
+              <input id="customer-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="order-email">Email</label>
+              <input id="order-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <label class="option"><input type="checkbox" name="subscribe" value="yes"> Получать информацию о скидках</label>
+            <div class="field">
+              <label for="phone">Номер телефона</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="address">Адрес доставки в Москве</label>
+              <input id="address" name="address" type="text" autocomplete="street-address" required>
+            </div>
+            <fieldset class="options">
+              <legend>Время доставки</legend>
+              <label class="option"><input id="asap" type="radio" name="delivery" value="asap" checked> Как можно скорее</label>
+              <label class="option"><input id="scheduled" type="radio" name="delivery" value="scheduled"> К указанному времени</label>
+            </fieldset>
+            <div class="field">
+              <label for="delivery-time">Желаемое время (07:00–23:00)</label>
+              <input id="delivery-time" name="delivery_time" type="time" min="07:00" max="23:00" disabled>
+            </div>
+            <div class="form-actions">
+              <button type="submit">Отправить заказ</button>
+              <button type="reset" class="secondary">Сбросить</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <p><strong>Контакты</strong></p>
+      <p>Телефон: <a href="tel:+70000000000">+7 (000) 000-00-00</a> · ежедневно с 07:00 до 23:00</p>
+      <p>Почта: <a href="mailto:lunch@example.com">lunch@example.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
